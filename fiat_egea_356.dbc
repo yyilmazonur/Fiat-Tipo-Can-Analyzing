@@ -1,0 +1,14 @@
+VERSION ""
+
+NS_ :
+    CM_
+    VAL_
+
+BS_:
+
+BU_: PC IPC BCM
+
+BO_ 2566840561 IPC_UDS_Request: 8 PC
+ SG_ UDS_Payload : 0|64@1+ (1,0) [0|0] "" IPC
+
+CM_ BO_ 2566840561 "29-bit UDS diagnostic request to IPC (0x18DA60F1). Supports 0x10 sessions, 0x22 read (VIN/odometer), 0x19 DTC, and 0x2F actuator tests.";
